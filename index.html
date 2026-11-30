@@ -3,29 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ゴールテープAI予想（Goaltape）公式サイト</title>
-<style>body{font-family:sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.8;color:#222}h1{font-size:1.6em}h2{font-size:1.15em;margin-top:2em}a{color:#0b57d0}</style>
+<title>ゴールテープ｜競馬も競艇も、毎日ぜんぶ検証する</title>
+<meta name="description" content="ゴールテープは、AIによる競馬・競艇の予想と結果検証を行うメディアです。全レース予想をnoteで無料公開中。再現性の高いゴールへ。">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: #0a1430;
+    color: #f5f2e8;
+    min-height: 100vh;
+    padding: 40px 20px 32px;
+  }
+  .wrap { max-width: 440px; margin: 0 auto; text-align: center; }
+  .icon {
+    width: 120px; height: 120px;
+    border-radius: 24px;
+    border: 3px solid #d4af37;
+    box-shadow: 0 4px 24px rgba(212, 175, 55, 0.35);
+  }
+  h1 {
+    font-size: 1.9em;
+    letter-spacing: 0.08em;
+    margin-top: 20px;
+    color: #ffffff;
+  }
+  .catch {
+    font-size: 1.05em;
+    font-weight: bold;
+    color: #d4af37;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+  .sub {
+    font-size: 0.9em;
+    color: #c9cede;
+    margin-top: 6px;
+  }
+  .links { margin-top: 32px; display: flex; flex-direction: column; gap: 14px; }
+  .btn {
+    display: block;
+    background: #101f47;
+    border: 1.5px solid #d4af37;
+    border-radius: 14px;
+    padding: 16px 18px;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: left;
+    transition: background 0.15s ease;
+  }
+  .btn:active, .btn:hover { background: #1a2f63; }
+  .btn .name { font-size: 1.1em; font-weight: bold; display: block; }
+  .btn .desc { font-size: 0.85em; color: #c9cede; display: block; margin-top: 3px; }
+  .about {
+    margin-top: 36px;
+    font-size: 0.8em;
+    line-height: 1.8;
+    color: #9aa3bd;
+    text-align: left;
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid #26325c;
+    font-size: 0.8em;
+    color: #9aa3bd;
+  }
+  footer a { color: #c9cede; text-decoration: underline; margin: 0 6px; }
+</style>
 </head>
 <body>
-<h1>ゴールテープAI予想</h1>
-<p>競馬も競艇も、毎日ぜんぶ検証する。外れも全部公開。</p>
-<p>ゴールテープは、AIによる競馬・競艇の予想と結果検証を行うメディアです。公式データをもとに全レースを100点スコアで分析し、予想と検証結果を毎日公開しています。再現性の高いゴールへ。</p>
-<h2>公式アカウント</h2>
-<ul>
-<li>YouTube: ゴールテープAI予想（@goaltape_ai）</li>
-<li>X: @goaltape_ai</li>
-<li>Instagram: @goaltape_ai</li>
-<li>Threads: @goaltape_ai</li>
-<li>TikTok: @goaltape_ai</li>
-<li>note: @goaltape_ai</li>
-</ul>
-<h2>アプリ「Goaltape」について</h2>
-<p>当運営者は、自身のアカウントへの投稿・動画アップロードを自動化する専用ツール「Goaltape」を開発・運用しています。本アプリは第三者への提供・配布を行いません。</p>
-<ul>
-<li><a href="terms.html">利用規約</a></li>
-<li><a href="privacy.html">プライバシーポリシー</a></li>
-</ul>
-<h2>お問い合わせ</h2>
-<p>メールアドレス: goaltape.ai@gmail.com</p>
+<div class="wrap">
+  <img class="icon" src="icon.png" alt="ゴールテープ アイコン">
+  <h1>ゴールテープ</h1>
+  <p class="catch">競馬も競艇も、毎日ぜんぶ検証する</p>
+  <p class="sub">再現性の高いゴールへ</p>
+
+  <div class="links">
+    <a class="btn" href="https://note.com/goaltape_ai">
+      <span class="name">note</span>
+      <span class="desc">全レース予想を無料公開</span>
+    </a>
+    <a class="btn" href="https://www.youtube.com/@goaltape_ai">
+      <span class="name">YouTube</span>
+      <span class="desc">ゴールテープAI予想</span>
+    </a>
+    <a class="btn" href="https://www.tiktok.com/@goaltape_ai">
+      <span class="name">TikTok</span>
+      <span class="desc">ゴールテープAI予想</span>
+    </a>
+    <a class="btn" href="https://x.com/goaltape_ai">
+      <span class="name">X</span>
+      <span class="desc">ゴールテープ</span>
+    </a>
+  </div>
+
+  <div class="about">
+    <p>ゴールテープは、AIによる競馬・競艇の予想と結果検証を行うメディアです。公式データをもとに全レースを100点スコアで分析し、予想と検証結果を毎日公開しています。外れも全部公開します。</p>
+    <p style="margin-top:10px;">アプリ「Goaltape」について：当運営者は、自身のアカウントへの投稿・動画アップロードを自動化する専用ツール「Goaltape」を開発・運用しています。本アプリは第三者への提供・配布を行いません。お問い合わせ： goaltape.ai@gmail.com</p>
+  </div>
+
+  <footer>
+    <a href="terms.html">利用規約</a>／<a href="privacy.html">プライバシーポリシー</a>
+  </footer>
+</div>
 </body>
 </html>
